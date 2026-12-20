@@ -1,81 +1,38 @@
-- repo: raspbian_stable
-  subrepo: main
+- repo: homebrew
   srcname: librist
-  binnames:
-    - librist-dev
-    - librist4
-    - rist-tools
   visiblename: librist
-  version: 0.2.11
-  origversion: 0.2.11+dfsg-1
-  status: outdated
-  maintainers:
-    - florian@debian.org
-  categories:
-    - misc
-- repo: deepin_23
-  subrepo: main
+  version: 0.2.21
+  origversion: null
+  status: newest
+  summary: Reliable Internet Stream Transport (RIST)
+- repo: homebrew
   srcname: librist
-  binnames:
-    - librist-dev
-    - librist4
-    - rist-tools
   visiblename: librist
-  version: 0.2.7
-  origversion: 0.2.7+dfsg-1
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Reliable Internet Stream Transport (RIST)
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: librist
+  visiblename: librist
+  version: 0.2.10
+  origversion: 0.2.10-bp156.1.4
   status: outdated
-  maintainers:
-    - florian@debian.org
+  summary: Reliable Internet Stream Transport protocol
+  licenses:
+    - BSD-2-Clause
   categories:
-    - libs
+    - Development/Libraries/C and C++
 - repo: aerynos
   srcname: librist
   visiblename: librist
-  version: 0.2.20
+  version: 0.2.21
   origversion: null
   status: newest
   summary: A library that can be used to add the RIST protocol to applications
   licenses:
     - BSD-2-Clause
-- repo: alpine_3_17
-  subrepo: community
-  srcname: librist
-  binname: librist
-  visiblename: librist
-  version: 0.2.7
-  origversion: 0.2.7-r0
-  status: outdated
-  summary: Reliable Internet Stream Transport (RIST)
-  maintainers:
-    - kevin@muxable.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_17
-  subrepo: community
-  srcname: librist
-  binname: librist-dev
-  visiblename: librist-dev
-  version: 0.2.7
-  origversion: 0.2.7-r0
-  status: outdated
-  summary: Reliable Internet Stream Transport (RIST) (development files)
-  maintainers:
-    - kevin@muxable.com
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_17
-  subrepo: community
-  srcname: librist
-  binname: librist-progs
-  visiblename: librist-progs
-  version: 0.2.7
-  origversion: 0.2.7-r0
-  status: outdated
-  summary: Tools for working with RIST
-  maintainers:
-    - kevin@muxable.com
-  licenses:
-    - BSD-2-Clause
 - repo: alpine_3_18
   subrepo: community
   srcname: librist
@@ -271,21 +228,6 @@
     - kevin@muxable.com
   licenses:
     - BSD-2-Clause
-- repo: deepin_25
-  subrepo: main
-  srcname: librist
-  binnames:
-    - librist-dev
-    - librist4
-    - rist-tools
-  visiblename: librist
-  version: 0.2.11
-  origversion: 0.2.11+dfsg-1
-  status: outdated
-  maintainers:
-    - florian@debian.org
-  categories:
-    - misc
 - repo: alpine_3_23
   subrepo: community
   srcname: librist
@@ -299,6 +241,12 @@
     - kevin@muxable.com
   licenses:
     - BSD-2-Clause
+- repo: conancenter
+  srcname: librist
+  visiblename: librist
+  version: 0.2.20
+  origversion: null
+  status: outdated
 - repo: alpine_3_23
   subrepo: community
   srcname: librist
@@ -352,6 +300,45 @@
   licenses:
     - BSD-2-Clause
 - repo: alpine_3_24
+  subrepo: community
+  srcname: librist
+  binname: librist-progs
+  visiblename: librist-progs
+  version: 0.2.15
+  origversion: 0.2.15-r0
+  status: outdated
+  summary: Tools for working with RIST
+  maintainers:
+    - kevin@muxable.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: librist
+  binname: librist
+  visiblename: librist
+  version: 0.2.15
+  origversion: 0.2.15-r0
+  status: outdated
+  summary: Reliable Internet Stream Transport (RIST)
+  maintainers:
+    - kevin@muxable.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: librist
+  binname: librist-dev
+  visiblename: librist-dev
+  version: 0.2.15
+  origversion: 0.2.15-r0
+  status: outdated
+  summary: Reliable Internet Stream Transport (RIST) (development files)
+  maintainers:
+    - kevin@muxable.com
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
   subrepo: community
   srcname: librist
   binname: librist-progs
@@ -412,8 +399,8 @@
     - librist-tools
     - librist-tools-debuginfo
   visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20-alt1
+  version: 0.2.21
+  origversion: 0.2.21-alt1
   status: newest
   summary: RIST protocol support
   maintainers:
@@ -427,8 +414,8 @@
   srcname: librist
   binname: librist
   visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20-1
+  version: 0.2.21
+  origversion: 0.2.21-1
   status: newest
   summary: A library that can be used to add the RIST protocol to applications
   licenses:
@@ -450,8 +437,8 @@
   srcname: librist
   binname: librist
   visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20-1
+  version: 0.2.21
+  origversion: 0.2.21-1
   status: newest
   summary: A library that can be used to add the RIST protocol to applications
   licenses:
@@ -511,12 +498,6 @@
   summary: Reliable Internet Stream Transport (programs)
   licenses:
     - BSD-2-Clause
-- repo: conancenter
-  srcname: librist
-  visiblename: librist
-  version: 0.2.20
-  origversion: null
-  status: newest
 - repo: deb_multimedia_unstable
   subrepo: main
   srcname: librist-dmo
@@ -524,8 +505,8 @@
     - librist4
     - librist-dev
   visiblename: librist-dmo
-  version: 0.2.20
-  origversion: 1:0.2.20-dmo1
+  version: 0.2.21
+  origversion: 1:0.2.21-dmo1
   status: newest
   maintainers:
     - marillat@deb-multimedia.org
@@ -569,8 +550,8 @@
     - librist4
     - rist-tools
   visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20+dfsg-1
+  version: 0.2.21
+  origversion: 0.2.21+dfsg-1
   status: newest
   maintainers:
     - florian@debian.org
@@ -584,8 +565,53 @@
     - librist4
     - rist-tools
   visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20+dfsg-1
+  version: 0.2.21
+  origversion: 0.2.21+dfsg-1
+  status: newest
+  maintainers:
+    - florian@debian.org
+  categories:
+    - misc
+- repo: deepin_23
+  subrepo: main
+  srcname: librist
+  binnames:
+    - librist-dev
+    - librist4
+    - rist-tools
+  visiblename: librist
+  version: 0.2.7
+  origversion: 0.2.7+dfsg-1
+  status: outdated
+  maintainers:
+    - florian@debian.org
+  categories:
+    - libs
+- repo: deepin_25
+  subrepo: main
+  srcname: librist
+  binnames:
+    - librist-dev
+    - librist4
+    - rist-tools
+  visiblename: librist
+  version: 0.2.11
+  origversion: 0.2.11+dfsg-1
+  status: outdated
+  maintainers:
+    - florian@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: librist
+  binnames:
+    - librist-dev
+    - librist4
+    - rist-tools
+  visiblename: librist
+  version: 0.2.21
+  origversion: 0.2.21+dfsg-1
   status: newest
   maintainers:
     - florian@debian.org
@@ -633,31 +659,12 @@
   visiblename: net-libs/librist
   version: 0.2.20
   origversion: null
-  status: newest
+  status: outdated
   summary: Reliable Internet Stream Transport (RIST)
   maintainers:
     - fallback-mnt-exherbo@repology
   categories:
     - net-libs
-- repo: fedora_39
-  subrepo: release
-  srcname: librist
-  binnames:
-    - librist
-    - librist-devel
-    - librist-doc
-    - rist-tools
-    - librist-debuginfo
-    - librist-debugsource
-  visiblename: librist
-  version: 0.2.7
-  origversion: 0.2.7-2.fc39
-  status: outdated
-  summary: Library for Reliable Internet Stream Transport (RIST) protocol
-  licenses:
-    - BSD-2-Clause and ISC
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: librist
@@ -762,21 +769,6 @@
     - BSD-2-Clause and ISC
   categories:
     - Unspecified
-- repo: openkylin_3_0
-  subrepo: huanghe/main
-  srcname: librist
-  binnames:
-    - librist-dev
-    - librist4
-    - rist-tools
-  visiblename: librist
-  version: 0.2.10
-  origversion: 0.2.10+dfsg-ok1
-  status: legacy
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - libs
 - repo: fedora_rawhide
   subrepo: development
   srcname: librist
@@ -786,8 +778,8 @@
     - librist-doc
     - rist-tools
   visiblename: librist
-  version: 0.2.11
-  origversion: 0.2.11-2.fc45
+  version: 0.2.20
+  origversion: 0.2.20-1.fc46
   status: outdated
   summary: Library for Reliable Internet Stream Transport (RIST) protocol
   licenses:
@@ -798,7 +790,7 @@
   srcname: multimedia/librist
   binname: librist
   visiblename: multimedia/librist
-  version: 0.2.20
+  version: 0.2.21
   origversion: null
   status: newest
   summary: Library for Reliable Internet Stream Transport (RIST) protocol
@@ -819,33 +811,6 @@
     - BSD-2
   categories:
     - net-libs
-- repo: gentoo
-  srcname: net-libs/librist
-  visiblename: net-libs/librist
-  version: 0.2.8
-  origversion: 0.2.8-r1
-  status: legacy
-  summary: Library for Reliable Internet Stream Transport (RIST) protocol
-  maintainers:
-    - leio@gentoo.org
-  licenses:
-    - BSD-2
-  categories:
-    - net-libs
-- repo: homebrew
-  srcname: librist
-  visiblename: librist
-  version: 0.2.20
-  origversion: null
-  status: newest
-  summary: Reliable Internet Stream Transport (RIST)
-- repo: homebrew
-  srcname: librist
-  visiblename: librist
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Reliable Internet Stream Transport (RIST)
 - repo: kali_rolling
   subrepo: main
   srcname: librist
@@ -854,8 +819,8 @@
     - librist4
     - rist-tools
   visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20+dfsg-1
+  version: 0.2.21
+  origversion: 0.2.21+dfsg-1
   status: newest
   maintainers:
     - florian@debian.org
@@ -880,19 +845,6 @@
   version: 0.2.11
   origversion: null
   status: outdated
-  summary: Library for Reliable Internet Stream Transport (RIST) protocol
-  maintainers:
-    - leio@gentoo.org
-  licenses:
-    - BSD-2
-  categories:
-    - net-libs
-- repo: liguros_develop
-  srcname: net-libs/librist
-  visiblename: net-libs/librist
-  version: 0.2.8
-  origversion: 0.2.8-r1
-  status: legacy
   summary: Library for Reliable Internet Stream Transport (RIST) protocol
   maintainers:
     - leio@gentoo.org
@@ -928,18 +880,51 @@
   visiblename: librist
   version: 0.2.20
   origversion: 0.2.20-1.mga11
-  status: newest
+  status: outdated
   summary: Library for Reliable Internet Stream Transport (RIST) protocol
   licenses:
     - BSD-2-Clause and ISC
   categories:
     - System/Libraries
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: librist
+  binname: librist
+  visiblename: librist
+  version: 0.2.21
+  origversion: 0.2.21-1
+  status: newest
+  summary: A library that can be used to add the RIST protocol to applications
+  licenses:
+    - BSD-2-Clause
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: librist
+  binname: librist
+  visiblename: librist
+  version: 0.2.21
+  origversion: 0.2.21-1
+  status: newest
+  summary: A library that can be used to add the RIST protocol to applications
+  licenses:
+    - BSD-2-Clause
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: librist
+  binname: librist
+  visiblename: librist
+  version: 0.2.21
+  origversion: 0.2.21-1
+  status: newest
+  summary: A library that can be used to add the RIST protocol to applications
+  licenses:
+    - BSD-2-Clause
 - repo: msys2_clang64
   srcname: mingw-w64-librist
   binname: mingw-w64-clang-x86_64-librist
   visiblename: mingw-w64-clang-x86_64-librist
-  version: 0.2.20
-  origversion: 0.2.20-2
+  version: 0.2.21
+  origversion: 0.2.21-1
   status: newest
   summary: A library that can be used to add the RIST protocol to applications (mingw-w64)
   licenses:
@@ -948,8 +933,8 @@
   srcname: mingw-w64-librist
   binname: mingw-w64-clang-aarch64-librist
   visiblename: mingw-w64-clang-aarch64-librist
-  version: 0.2.20
-  origversion: 0.2.20-2
+  version: 0.2.21
+  origversion: 0.2.21-1
   status: newest
   summary: A library that can be used to add the RIST protocol to applications (mingw-w64)
   licenses:
@@ -958,8 +943,8 @@
   srcname: mingw-w64-librist
   binname: mingw-w64-ucrt-x86_64-librist
   visiblename: mingw-w64-ucrt-x86_64-librist
-  version: 0.2.20
-  origversion: 0.2.20-2
+  version: 0.2.21
+  origversion: 0.2.21-1
   status: newest
   summary: A library that can be used to add the RIST protocol to applications (mingw-w64)
   licenses:
@@ -1033,6 +1018,19 @@
     - MIT
     - ISC
 - repo: nix_stable_26_05
+  srcname: librist
+  visiblename: librist
+  version: 0.2.11
+  origversion: null
+  status: outdated
+  summary: Library that can be used to easily add the RIST protocol to your application
+  maintainers:
+    - raphael-git@tapesoftware.net
+  licenses:
+    - BSD-2-Clause
+    - MIT
+    - ISC
+- repo: nix_stable_26_11
   srcname: librist
   visiblename: librist
   version: 0.2.11
@@ -1119,6 +1117,21 @@
   categories:
     - libs
 - repo: openkylin_3_0
+  subrepo: huanghe/main
+  srcname: librist
+  binnames:
+    - librist-dev
+    - librist4
+    - rist-tools
+  visiblename: librist
+  version: 0.2.10
+  origversion: 0.2.10+dfsg-ok1
+  status: legacy
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - libs
+- repo: openkylin_3_0
   subrepo: huanghe-proposed/main
   srcname: librist
   binnames:
@@ -1141,8 +1154,8 @@
     - librist-devel
     - librist-tools
   visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20-1mamba
+  version: 0.2.21
+  origversion: 0.2.21-1mamba
   status: newest
   summary: A library that can be used to easily add the RIST protocol to your application
   maintainers:
@@ -1163,7 +1176,7 @@
   visiblename: librist
   version: 0.2.20
   origversion: 0.2.20-1
-  status: newest
+  status: outdated
   summary: Library for the Reliable Internet Stream Transport protocol
   maintainers:
     - bero@lindev.ch
@@ -1183,7 +1196,7 @@
   visiblename: librist
   version: 0.2.20
   origversion: 0.2.20-1
-  status: newest
+  status: outdated
   summary: Library for the Reliable Internet Stream Transport protocol
   maintainers:
     - bero@lindev.ch
@@ -1203,18 +1216,6 @@
     - BSD-2-Clause
   categories:
     - Development/Libraries/C and C++
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: librist
-  visiblename: librist
-  version: 0.2.10
-  origversion: 0.2.10-bp156.1.4
-  status: outdated
-  summary: Reliable Internet Stream Transport protocol
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Development/Libraries/C and C++
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: librist
@@ -1226,8 +1227,8 @@
     - rist-tools
   visiblename: librist
   version: 0.2.20
-  origversion: 0.2.20-1.2
-  status: newest
+  origversion: 0.2.20-1.3
+  status: outdated
   summary: Reliable Internet Stream Transport protocol
   licenses:
     - BSD-2-Clause
@@ -1244,23 +1245,12 @@
   visiblename: librist
   version: 0.2.20
   origversion: 0.2.20-17.7
-  status: newest
+  status: outdated
   summary: Reliable Internet Stream Transport protocol
   licenses:
     - BSD-2-Clause
   categories:
     - Development/Libraries/C and C++
-- repo: parabola
-  subrepo: extra
-  srcname: librist
-  binname: librist
-  visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20-1
-  status: newest
-  summary: A library that can be used to add the RIST protocol to applications
-  licenses:
-    - BSD-2-Clause
 - repo: parrot
   subrepo: parrot-updates/main
   srcname: librist
@@ -1296,7 +1286,7 @@
   visiblename: librist
   version: 0.2.20
   origversion: 0.2.20-1pclos2026
-  status: newest
+  status: outdated
   summary: Library for Reliable Internet Stream Transport (RIST) protocol
   categories:
     - System/Libraries
@@ -1319,7 +1309,7 @@
   visiblename: librist
   version: 0.2.20
   origversion: 0.2.20-1
-  status: newest
+  status: outdated
 - repo: pureos_landing
   subrepo: landing/main
   srcname: librist
@@ -1350,6 +1340,36 @@
     - florian@debian.org
   categories:
     - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: librist
+  binnames:
+    - librist-dev
+    - librist4
+    - rist-tools
+  visiblename: librist
+  version: 0.2.11
+  origversion: 0.2.11+dfsg-1
+  status: outdated
+  maintainers:
+    - florian@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: librist
+  binnames:
+    - librist-dev
+    - librist4
+    - rist-tools
+  visiblename: librist
+  version: 0.2.13
+  origversion: 0.2.13+dfsg-1+rpi1
+  status: outdated
+  maintainers:
+    - florian@debian.org
+  categories:
+    - libs
 - repo: rosa_2019_1
   subrepo: main/release
   srcname: librist
@@ -1391,7 +1411,7 @@
 - repo: slackbuilds
   srcname: libraries/librist
   visiblename: libraries/librist
-  version: 0.2.20
+  version: 0.2.21
   origversion: null
   status: newest
   maintainers:
@@ -1402,12 +1422,12 @@
   srcname: librist
   binname: librist
   visiblename: librist
-  version: 0.2.10
+  version: 0.2.20
   origversion: null
   status: outdated
   summary: A library that can be used to easily add the RIST protocol to your application
   maintainers:
-    - staudi.kaos@gmail.com
+    - clint@eschberger.info
   licenses:
     - BSD-2-Clause
   categories:
@@ -1416,12 +1436,12 @@
   srcname: librist
   binname: librist-dbginfo
   visiblename: librist-dbginfo
-  version: 0.2.10
+  version: 0.2.20
   origversion: null
   status: outdated
   summary: Debug symbols for librist
   maintainers:
-    - staudi.kaos@gmail.com
+    - clint@eschberger.info
   licenses:
     - BSD-2-Clause
   categories:
@@ -1430,12 +1450,12 @@
   srcname: librist
   binname: librist-devel
   visiblename: librist-devel
-  version: 0.2.10
+  version: 0.2.20
   origversion: null
   status: outdated
   summary: Development files for librist
   maintainers:
-    - staudi.kaos@gmail.com
+    - clint@eschberger.info
   licenses:
     - BSD-2-Clause
   categories:
@@ -1445,7 +1465,7 @@
   visiblename: librist
   version: 0.2.20
   origversion: null
-  status: newest
+  status: outdated
   summary: Reliable Internet Stream Transport
   maintainers:
     - rene@exactco.de
@@ -1457,7 +1477,7 @@
   srcname: librist
   binname: librist
   visiblename: librist
-  version: 0.2.20
+  version: 0.2.21
   origversion: null
   status: newest
   summary: Library to add the RIST protocol to applications
@@ -1533,7 +1553,7 @@
   visiblename: librist
   version: 0.2.20
   origversion: 0.2.20+dfsg-1
-  status: newest
+  status: outdated
   maintainers:
     - florian@debian.org
   categories:
@@ -1546,8 +1566,8 @@
     - librist4
     - rist-tools
   visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20+dfsg-1
+  version: 0.2.21
+  origversion: 0.2.21+dfsg-1
   status: newest
   maintainers:
     - florian@debian.org
@@ -1556,11 +1576,24 @@
 - repo: void_x86_64
   subrepo: x86_64
   srcname: librist
+  binname: rist-utils
+  visiblename: rist-utils
+  version: 0.2.20
+  origversion: 0.2.20_1
+  status: outdated
+  summary: Reliable Internet Stream Transport (RIST) - utils
+  maintainers:
+    - duncaen@voidlinux.org
+  licenses:
+    - BSD-2-Clause
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: librist
   binname: librist
   visiblename: librist
   version: 0.2.20
   origversion: 0.2.20_1
-  status: newest
+  status: outdated
   summary: Reliable Internet Stream Transport (RIST)
   maintainers:
     - duncaen@voidlinux.org
@@ -1573,21 +1606,8 @@
   visiblename: librist-devel
   version: 0.2.20
   origversion: 0.2.20_1
-  status: newest
+  status: outdated
   summary: Reliable Internet Stream Transport (RIST) - development files
-  maintainers:
-    - duncaen@voidlinux.org
-  licenses:
-    - BSD-2-Clause
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: librist
-  binname: rist-utils
-  visiblename: rist-utils
-  version: 0.2.20
-  origversion: 0.2.20_1
-  status: newest
-  summary: Reliable Internet Stream Transport (RIST) - utils
   maintainers:
     - duncaen@voidlinux.org
   licenses:
@@ -1599,72 +1619,9 @@
     - librist4
     - librist-devel
   visiblename: librist
-  version: 0.2.20
+  version: 0.2.21
   origversion: null
   status: newest
   summary: Library that can be used to add the RIST protocol to applications
   categories:
     - Libs
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: librist
-  binnames:
-    - librist-dev
-    - librist4
-    - rist-tools
-  visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20+dfsg-1
-  status: newest
-  maintainers:
-    - florian@debian.org
-  categories:
-    - misc
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: librist
-  binname: librist
-  visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20-1
-  status: newest
-  summary: A library that can be used to add the RIST protocol to applications
-  licenses:
-    - BSD-2-Clause
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: librist
-  binname: librist
-  visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20-1
-  status: newest
-  summary: A library that can be used to add the RIST protocol to applications
-  licenses:
-    - BSD-2-Clause
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: librist
-  binname: librist
-  visiblename: librist
-  version: 0.2.20
-  origversion: 0.2.20-1
-  status: newest
-  summary: A library that can be used to add the RIST protocol to applications
-  licenses:
-    - BSD-2-Clause
-- repo: raspbian_testing
-  subrepo: main
-  srcname: librist
-  binnames:
-    - librist-dev
-    - librist4
-    - rist-tools
-  visiblename: librist
-  version: 0.2.13
-  origversion: 0.2.13+dfsg-1+rpi1
-  status: outdated
-  maintainers:
-    - florian@debian.org
-  categories:
-    - libs
