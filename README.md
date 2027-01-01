@@ -39,12 +39,31 @@ Total: **115,623** lines of code across **316** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-10 | 0 | 0 | 0 | 0 | 0 | 6 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-11 | 0 | 0 | 0 | 0 | 0 | 6 |
+
+## Distribution status
+
+Reported by **124** distros on [repology.org](https://repology.org/project/librist). **7** are ✅ on the latest upstream release, **112** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.2.21` | 🪦 legacy |
+| Debian 14 | `0.2.21` | ⚠️ outdated |
+| Debian 13 | `0.2.11` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.2.11` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.2.10` | ⚠️ outdated |
+| Arch | `0.2.21` | ⚠️ outdated |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `0.2.20` | ⚠️ outdated |
+| Nix unstable | `0.2.20` | ⚠️ outdated |
+| Void | `0.2.20` | ⚠️ outdated |
+| Alpine edge | `0.2.15` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.2.20` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -55,4 +74,4 @@ Install metadata for librist lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:32:28Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:04:47Z._
